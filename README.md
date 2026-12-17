@@ -16,11 +16,9 @@ Projeto individual da **Ficha Laboratorial nº 6** (Engenharia de Software — I
 * **Utilizador:** `ricardopaiva`
 * **Password:** `Iscte2026!`
 
-### phpMyAdmin / MySQL
-* **Utilizador:** `root`
-* **Password:** `antonio2`
-
 ## Como executar
+
+Coloque o ficheiro `.env` na raiz do projeto (com `MYSQL_ROOT_PASSWORD`, `MYSQL_USER` e `MYSQL_PASSWORD`) e execute:
 
 ```bash
 docker compose up -d
@@ -31,9 +29,8 @@ docker compose up -d
 ```text
 WordPress/
 ├── docker-compose.yml   # Configuração dos contentores WordPress, MySQL e phpMyAdmin
-├── .env                 # Variáveis de ambiente da base de dados
 ├── db/
 │   └── backup.sql       # Dump da base de dados WordPress (mysqldump)
 ├── wp-content/          # Temas, plugins e uploads (inclui o CV em PDF)
-└── README.md            # Documentação, portas e credenciais
+└── README.md            # Documentação, porta, utilizador e password do wp-admin
 ```
